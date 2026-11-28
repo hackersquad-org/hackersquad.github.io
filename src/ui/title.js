@@ -1,4 +1,4 @@
-// Title screen (#title, ui lane). Key art over the live warehouse: the eight fighters lined up on their real voxel models
+// Title screen (#title, ui lane). Key art over the live warehouse: the nine fighters lined up on their real voxel models
 // (kit.model on their own rigs, their secondary life running: Adam's drone, Ana's twin tails, Connector's wobble), each
 // in a held frame of one of its own clips, data motes rising round them, neon glows behind in deep bokeh; a slow push-in
 // on enter, then a breathing drift (+ a little mouse parallax). The lens is fitted every frame to the line-up's posed
@@ -63,6 +63,7 @@ export const STAGE = {
     { id: 'bryan', clip: 'keyart', u: 0, show: 1, x: 0.95, z: -0.9, face: Math.PI + 0.1, look: [0.5, 1.2] },
     { id: 'clara', clip: 'keyart', u: 0, show: 1, x: -0.5, z: -0.9, face: Math.PI - 0.15, look: [0.7, 1.4] },
     { id: 'ben', clip: 'keyart', u: 0, show: 1, x: -1.9, z: -1.0, face: Math.PI - 0.3, look: [0.6, 1.3] },
+    { id: 'jaytech', clip: 'keyart', u: 0, show: 1, x: -3.3, z: -0.85, face: Math.PI - 0.35, look: [0.6, 1.3] },
   ],
 };
 
